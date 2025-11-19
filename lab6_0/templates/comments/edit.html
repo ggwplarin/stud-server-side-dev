@@ -1,0 +1,22 @@
+<section class="card card--auth">
+  <h1 class="card__title">Редактирование комментария</h1>
+  <p class="card__subtitle">Уточните мысль или исправьте опечатки.</p>
+
+  <form
+    method="POST"
+    action="/comments/{{ comment.id }}/edit"
+    class="form"
+  >
+    <div class="form-row">
+      <label class="form-label" for="comment-edit-text">Текст комментария</label>
+      <textarea
+        id="comment-edit-text"
+        class="textarea"
+        name="text"
+        rows="3"
+      >{{ comment.text }}</textarea>
+    </div>
+
+    <button type="submit" class="btn">Сохранить</button>
+  </form>
+</section>

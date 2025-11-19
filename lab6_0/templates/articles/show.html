@@ -1,0 +1,42 @@
+<section class="card">
+  <header class="article-header">
+    <h1 class="article-header__title">{{ article.name }}</h1>
+    <p class="article-header__meta">
+      Автор: <strong>{{ author_name }}</strong>
+      <span class="article-meta__date">{{ article_created }}</span>
+    </p>
+  </header>
+  <div class="article-content">
+    {{ article.text }}
+  </div>
+</section>
+
+<section class="card card--compact comments-section">
+  <h2 class="comments-section__title">Комментарии</h2>
+  <div class="table-wrapper">
+    <table class="comments-table">
+      <thead>
+        <tr>
+          <th>Автор</th>
+          <th>Комментарий</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        {{ comments_rows }}
+      </tbody>
+    </table>
+  </div>
+
+  <form method="POST" action="/articles/{{ article.id }}/comments" class="form comment-form">
+    <div class="form-grid">
+      <div class="form-row">
+        <label class="form-label" for="comment-text">Новый комментарий</label>
+        <textarea id="comment-text" name="text" class="textarea" rows="3"></textarea>
+      </div>
+      <div class="form-actions">
+        <button type="submit" class="btn btn--sm">Комментировать</button>
+      </div>
+    </div>
+  </form>
+</section>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+
+<body class="app">
+  <header class="app-header">
+    <div class="app-header__inner container">
+      <a href="/" class="brand">
+        <span class="brand__symbol" aria-hidden="true">𝒜</span>
+        <span class="brand__text">
+          <span class="brand__accent">Учебный</span>
+          <span class="brand__tagline">блог</span>
+        </span>
+      </a>
+      <nav class="nav">
+        <a href="/" class="nav__link">Главная</a>
+        <a href="/articles" class="nav__link">Статьи</a>
+      </nav>
+      <div class="app-header__user">
+        <span class="app-header__user-label">{{ user_label }}</span>
+        <a href="{{ auth_link_href }}" class="btn btn--ghost btn--sm">
+          {{ auth_link_text }}
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div class="container">
+      {{ content }}
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    <div class="container app-footer__inner">
+      <span class="muted">
+        Ларин Александр Олегович · 243-321
+      </span>
+    </div>
+  </footer>
+</body>
+
+</html>

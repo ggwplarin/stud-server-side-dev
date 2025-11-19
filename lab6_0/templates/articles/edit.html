@@ -1,0 +1,29 @@
+<section class="card card--auth">
+  <h1 class="card__title">Редактирование статьи</h1>
+  <p class="card__subtitle">Обновите заголовок и содержимое материала.</p>
+
+  <form method="POST" action="/articles/{{ article.id }}/edit" class="form">
+    <div class="form-row">
+      <label class="form-label" for="article-title">Заголовок</label>
+      <input
+        id="article-title"
+        class="input"
+        type="text"
+        name="name"
+        value="{{ article.name }}"
+      >
+    </div>
+
+    <div class="form-row">
+      <label class="form-label" for="article-text">Текст</label>
+      <textarea
+        id="article-text"
+        class="textarea"
+        name="text"
+        rows="5"
+      >{{ article.text }}</textarea>
+    </div>
+
+    <button type="submit" class="btn">Сохранить</button>
+  </form>
+</section>

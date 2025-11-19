@@ -1,0 +1,38 @@
+<section class="card card--auth">
+  <h1 class="card__title">{{ title }}</h1>
+  <p class="card__subtitle">
+    Войдите, чтобы создавать статьи, оставлять комментарии и управлять контентом.
+  </p>
+
+  <p class="form-error">{{ error }}</p>
+
+  <form method="POST" action="/login" class="form">
+    <div class="form-row">
+      <label class="form-label" for="login-email">Email</label>
+      <input
+        id="login-email"
+        class="input"
+        type="email"
+        name="email"
+        value="{{ email }}"
+      >
+    </div>
+
+    <div class="form-row">
+      <label class="form-label" for="login-password">Пароль</label>
+      <input
+        id="login-password"
+        class="input"
+        type="password"
+        name="password"
+      >
+    </div>
+
+    <button type="submit" class="btn">Войти</button>
+
+    <p class="form-footer">
+      Нет аккаунта?
+      <a href="/register" class="auth-link">Зарегистрируйтесь</a>
+    </p>
+  </form>
+</section>

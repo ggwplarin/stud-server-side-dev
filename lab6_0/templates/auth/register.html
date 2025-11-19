@@ -1,0 +1,59 @@
+<section class="card card--auth">
+  <h1 class="card__title">{{ title }}</h1>
+  <p class="card__subtitle">
+    Создайте аккаунт, чтобы управлять статьями и участвовать в обсуждении.
+  </p>
+
+  <p class="form-error">{{ error }}</p>
+
+  <form method="POST" action="/register" class="form">
+    <div class="form-row">
+      <label class="form-label" for="reg-nickname">Никнейм (опционально)</label>
+      <input
+        id="reg-nickname"
+        class="input"
+        type="text"
+        name="nickname"
+        value="{{ nickname }}"
+      >
+    </div>
+
+    <div class="form-row">
+      <label class="form-label" for="reg-email">Email</label>
+      <input
+        id="reg-email"
+        class="input"
+        type="email"
+        name="email"
+        value="{{ email }}"
+      >
+    </div>
+
+    <div class="form-row">
+      <label class="form-label" for="reg-password">Пароль</label>
+      <input
+        id="reg-password"
+        class="input"
+        type="password"
+        name="password"
+      >
+    </div>
+
+    <div class="form-row">
+      <label class="form-label" for="reg-password2">Повторите пароль</label>
+      <input
+        id="reg-password2"
+        class="input"
+        type="password"
+        name="password2"
+      >
+    </div>
+
+    <button type="submit" class="btn">Зарегистрироваться</button>
+
+    <p class="form-footer">
+      Уже есть аккаунт?
+      <a href="/login" class="auth-link">Войдите</a>
+    </p>
+  </form>
+</section>

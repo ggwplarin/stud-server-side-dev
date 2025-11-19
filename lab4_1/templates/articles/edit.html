@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>{{ title }}</title>
+  </head>
+  <body>
+    <h1>Редактирование статьи</h1>
+    <form method="POST" action="/articles/{{ article.id }}/edit">
+      <div>
+        <label>
+          Название:
+          <input type="text" name="name" value="{{ article.name }}" />
+        </label>
+      </div>
+      <div>
+        <label>
+          Текст:
+          <textarea name="text" rows="10" cols="60">{{ article.text }}</textarea>
+        </label>
+      </div>
+      <div>
+        <button type="submit">Сохранить</button>
+      </div>
+    </form>
+  </body>
+</html>
+
+
